@@ -1,0 +1,70 @@
+# جمهورية نبع · Republic of Naba
+
+<p align="center">
+  <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/">الموقع بالعربية</a> ·
+  <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en">Website in English</a>
+</p>
+
+[![تصوّر فني لمدينة نبع الخيالية · Concept art of the fictional city of Naba](city.webp)](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/)
+
+<div dir="rtl" lang="ar">
+
+<h2>هل توقِف مشروع الكهرباء؟</h2>
+
+<p>شكّلتَ حكومة ائتلافية، ووصل إلى مكتبك بلاغ عن تضارب مصالح في عقد محطة كهرباء. قد يعرّض التأخير إمدادات الطاقة للخطر. ما الذي تعرفه فعلًا؟ وماذا ستقول للمواطنين إن قررت مواصلة العمل؟</p>
+
+<p>يطوّر <strong>أنس</strong> «جمهورية نبع» ليتدرّب طلبة العلوم السياسية على قيادة حكومة خيالية خلال <strong>24 أسبوعًا افتراضيًا</strong>. يفحص الطالب الأدلة، ويفاوض شركاءه، ثم يشرح من سيتحمّل كلفة قراره وكيف سيراجعه إذا تغيّرت المعطيات.</p>
+
+<h3>جرّب دور رئيس الحكومة</h3>
+
+<p>في التجربة العامة المستقلة، فاوض لتشكيل ائتلاف في برلمان من مئة مقعد، واتخذ قرارًا بشأن النقل العام، ثم أجب عن سؤال صحفي. ستحصل في الختام على موجز لقراراتك.</p>
+
+<p><a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/#demo">ابدأ التجربة</a> · <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/#gallery">تصفّح الصور</a> · <a href="tour.mp4">شاهد الجولة المصوّرة</a></p>
+
+<h3>السؤال البحثي</h3>
+
+<p>هل يساعد التدريب الغامر الطالب على بناء حجة أقوى حين يواجه قضية جديدة؟ تصف مسودة الدراسة تصميم المحاكاة وفحص قواعدها حسابيًا. وتقترح توزيع الطلبة عشوائيًا بين مجموعتين، تتدرّب إحداهما بالنظارة والأخرى على الشاشة، ثم مقارنة تعاملهما مع قضية مستقلة. لم تُجمع بعد بيانات عن أداء الطلبة.</p>
+
+<h3>تطوّر المشروع</h3>
+
+<ul>
+<li><strong>مدينة نبع <bdi>0.1.2</bdi></strong> — يوزّع الطالب المياه بين حيّين ويحدّد ما يدّخره للغد، ثم يبرّر اختياره ويراجع النتيجة.</li>
+<li><strong>مدينة نبع <bdi>0.4.0</bdi></strong> — ثمانية أسابيع لإدارة خدمات المياه والطاقة والتفاوض على تمويلها.</li>
+<li><strong>مدينة نبع <bdi>0.4.1</bdi></strong> — نسخة محلية في المتصفح للتدريب ومراجعة سجل القرارات.</li>
+<li><strong>جمهورية نبع <bdi>0.5.0</bdi>، البناء 9</strong> — توسّعت المحاكاة إلى حكومة وطنية تبدأ بتشكيل ائتلاف وتنتهي بمساءلة انتخابية. يعود تصميم الدراسة إلى كانون الأول 2026.</li>
+</ul>
+
+<p>يجمع الفيديو بين عرض مبكر في <bdi>Unity</bdi> ولقطات لواجهة المدينة في الإصدار <bdi>0.4.0</bdi>. صورة الغلاف تصوّر فني للمدينة الخيالية.</p>
+
+<p>تظل شيفرة المحاكاة الكاملة وأدوات التقييم خاصة بفريق المشروع. يستهدف نموذج <bdi>Unity</bdi> نظارات <bdi>Meta Quest</bdi> ويحتاج إلى اختبار على الجهاز. لا يتوفر حاليًا رابط متجر موثّق لهذا الإصدار.</p>
+
+</div>
+
+---
+
+## Would you put the power project on hold?
+
+Your coalition has just taken office. A report alleges a conflict of interest in a power plant contract. A delay could put the electricity supply at risk. What do you know for certain? If you let construction continue, how would you explain that decision to the public?
+
+**Anas** is developing the Republic of Naba for political science students. Over **24 simulated weeks**, students lead a fictional government, weigh evidence, negotiate with coalition partners and explain who bears the cost of a decision. When new evidence comes in, they must decide whether to change course.
+
+### Take the prime minister’s seat
+
+In the standalone public demo, negotiate a coalition in a 100-seat parliament, make a public transport decision and answer a reporter’s question. You’ll receive a summary of your decisions at the end.
+
+[Start the demo](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en#demo) · [Explore the gallery](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en#gallery) · [Watch the video tour](tour.mp4)
+
+### Research question
+
+Does immersive practice help students make a stronger case when they face an unfamiliar policy problem? The draft study describes the simulation design and computational checks of its rules. It proposes randomly assigning students to headset or desktop practice, then comparing how they handle a new case. No student performance data have been collected.
+
+### Project milestones
+
+- **Naba City 0.1.2** — Students split water between two districts, decide how much to save for tomorrow, explain their choices and review the outcome.
+- **Naba City 0.4.0** — Eight simulated weeks of managing water and energy services and negotiating funding.
+- **Naba City 0.4.1** — A local browser version for practice and review of past decisions.
+- **Republic of Naba 0.5.0, build 9** — A national simulation from coalition formation through electoral accountability. The study design dates to December 2026.
+
+The video pairs an early Unity preview with screenshots from Naba City 0.4.0. The cover is concept art of the fictional city.
+
+The full simulation code and assessment materials remain private. The Unity prototype targets Meta Quest and still needs on-device validation. There is currently no verified store link for this build.
