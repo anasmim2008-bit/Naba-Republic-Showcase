@@ -14,7 +14,7 @@ function setMenu(open){
 hamburger.onclick=()=>setMenu(!nav.classList.contains('open'));
 document.addEventListener('click',e=>{if(!hamburger.contains(e.target))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);hamburger.focus()}});
-const updateNav=()=>$$('#nav a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#home')));
+const updateNav=()=>$$('#nav a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash==='#outcomes'?'#compare':location.hash||'#home')));
 window.addEventListener('hashchange',updateNav);
 const slides=[
  ['02-university-intro.png',['بداية الولاية','Taking office'],['يستعرض الطالب مهمته في إدارة المياه والطاقة على مدى ثمانية أسابيع.','The briefing introduces eight weeks of decisions on water and energy.']],
@@ -174,10 +174,15 @@ function translate(){
   $$('[data-en]').forEach(el=>el.textContent=tr(el.dataset.ar,el.dataset.en));
   $$('[data-label]').forEach(el=>el.setAttribute('aria-label',tr(el.dataset.arLabel,el.dataset.label)));
   $('#lang').setAttribute('lang',en?'ar':'en');
-  renderSlide(shown);redraw();updateNav();
+  document.querySelector('meta[name=description]').content=tr('قارن قرارات أحمد ونضال وسامر وأثرها على الثقة والانتخابات في جمهورية نبع عبر 24 أسبوعًا.','Compare the decisions of Ahmed, Nidal and Samer over 24 weeks in office, from coalition talks to election day in the Republic of Naba.');
+  renderSlide(shown);redraw();updateNav();nabaCompare.language(en);
 }
 $('#lang').onclick=()=>{
-  en=!en;translate();const url=new URL(location.href);
+  const marker=['#compare','#outcomes','#demo','#gallery','#research','#about'].findLast(sel=>$(sel).getBoundingClientRect().top<=100);
+  const before=marker?$(marker).getBoundingClientRect().top:0;
+  en=!en;translate();
+  if(marker)window.scrollBy({top:$(marker).getBoundingClientRect().top-before,behavior:'instant'});
+  const url=new URL(location.href);
   if(en)url.searchParams.set('lang','en');else url.searchParams.delete('lang');
   if(['https:','http:'].includes(location.protocol))history.replaceState(null,'',url);
 };

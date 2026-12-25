@@ -15,15 +15,18 @@
 
 <p>يطوّر <strong>أنس</strong> «جمهورية نبع» ليتدرّب طلبة العلوم السياسية على قيادة حكومة خيالية خلال <strong>24 أسبوعًا افتراضيًا</strong>. يفحص الطالب الأدلة، ويفاوض شركاءه، ثم يشرح من سيتحمّل كلفة قراره وكيف سيراجعه إذا تغيّرت المعطيات.</p>
 
+<h3>ثلاث حكومات تبدأ بـ63 مقعدًا</h3>
+<p>قارن قرارات أحمد ونضال وسامر في أي أسبوع. تتبّع تأييد البرلمان وثقة الجمهور والدين العام، وبدّل قرارًا واحدًا لترى كيف كان سيؤثر في مصير الحكومة. الحالات الثلاث تمثيلية.</p>
+<p><a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?week=3#compare">بلاغ العطاء</a> · <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?week=8#compare">تعرفة الخدمات</a> · <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?week=21#compare">التصويت على الثقة</a> · <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/#outcomes">النتائج والبدائل</a></p>
 <h3>جرّب دور رئيس الحكومة</h3>
 
 <p>في التجربة العامة المستقلة، فاوض لتشكيل ائتلاف في برلمان من مئة مقعد، واتخذ قرارًا بشأن النقل العام، ثم أجب عن سؤال صحفي. ستحصل في الختام على موجز لقراراتك.</p>
 
 <p><a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/#demo">ابدأ التجربة</a> · <a href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/#gallery">تصفّح الصور</a> · <a href="tour.mp4">شاهد الجولة المصوّرة</a></p>
 
-<h3>السؤال البحثي</h3>
+<h3>من تشكيل الائتلاف إلى اختبار الثقة</h3>
 
-<p>هل يساعد التدريب الغامر الطالب على بناء حجة أقوى حين يواجه قضية جديدة؟ تصف مسودة الدراسة تصميم المحاكاة وفحص قواعدها حسابيًا. وتقترح توزيع الطلبة عشوائيًا بين مجموعتين، تتدرّب إحداهما بالنظارة والأخرى على الشاشة، ثم مقارنة تعاملهما مع قضية مستقلة. لم تُجمع بعد بيانات عن أداء الطلبة.</p>
+<p>حلّلت الدراسة 72 قرارًا واختبرت 360 تغييرًا منفردًا، اكتمل منها 341 وتوقّف 19 بسبب حدود تصريف الأعمال. تقيس المحاكاة بقاء الحكومة وحصيلة الانتخابات بشكل منفصل عن جودة الحجة. وتقترح توزيع الطلبة عشوائيًا بين مجموعتين، تتدرّب إحداهما بالنظارة والأخرى على الشاشة، ثم مقارنة تعاملهما مع قضية مستقلة. لم تُجمع بعد بيانات عن أداء الطلبة.</p>
 
 <h3>تطوّر المشروع</h3>
 
@@ -36,7 +39,7 @@
 
 <p>يجمع الفيديو بين عرض مبكر في <bdi>Unity</bdi> ولقطات لواجهة المدينة في الإصدار <bdi>0.4.0</bdi>. صورة الغلاف تصوّر فني للمدينة الخيالية.</p>
 
-<p>تظل شيفرة المحاكاة الكاملة وأدوات التقييم خاصة بفريق المشروع. يستهدف نموذج <bdi>Unity</bdi> نظارات <bdi>Meta Quest</bdi> ويحتاج إلى اختبار على الجهاز. لا يتوفر حاليًا رابط متجر موثّق لهذا الإصدار.</p>
+<p>تبقى التقارير التفصيلية وسجلات الجلسات وشيفرة المحاكاة الكاملة وأدوات التقويم في المستودع الخاص. يستهدف نموذج <bdi>Unity</bdi> نظارات <bdi>Meta Quest</bdi> ويحتاج إلى اختبار على الجهاز. لا يتوفر حاليًا رابط متجر موثّق لهذا الإصدار.</p>
 
 </div>
 
@@ -48,15 +51,21 @@ Your coalition has just taken office. A report alleges a conflict of interest in
 
 **Anas** is developing the Republic of Naba for political science students. Over **24 simulated weeks**, students lead a fictional government, weigh evidence, negotiate with coalition partners and explain who bears the cost of a decision. When new evidence comes in, they must decide whether to change course.
 
+### Three governments starting with 63 seats
+
+Compare the choices of Ahmed, Nidal and Samer in any week. Track parliamentary support, public trust and debt. Change one decision and see how the outcome shifts. All three are fictional teaching cases.
+
+[The allegation](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en&week=3#compare) · [Service charges](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en&week=8#compare) · [Confidence vote](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en&week=21#compare) · [Results and alternatives](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en#outcomes)
+
 ### Take the prime minister’s seat
 
 In the standalone public demo, negotiate a coalition in a 100-seat parliament, make a public transport decision and answer a reporter’s question. You’ll receive a summary of your decisions at the end.
 
 [Start the demo](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en#demo) · [Explore the gallery](https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en#gallery) · [Watch the video tour](tour.mp4)
 
-### Research question
+### From coalition formation to a confidence vote
 
-Does immersive practice help students make a stronger case when they face an unfamiliar policy problem? The draft study describes the simulation design and computational checks of its rules. It proposes randomly assigning students to headset or desktop practice, then comparing how they handle a new case. No student performance data have been collected.
+The study examined 72 decisions and 360 single-decision substitutions. Of these, 341 ran to completion and 19 were blocked by caretaker restrictions. Government survival, election results and argument quality are assessed separately. It proposes randomly assigning students to headset or desktop practice, then comparing how they handle a new case. No student performance data have been collected.
 
 ### Project milestones
 
@@ -67,4 +76,4 @@ Does immersive practice help students make a stronger case when they face an unf
 
 The video pairs an early Unity preview with screenshots from Naba City 0.4.0. The cover is concept art of the fictional city.
 
-The full simulation code and assessment materials remain private. The Unity prototype targets Meta Quest and still needs on-device validation. There is currently no verified store link for this build.
+Detailed reports, session files, the full simulator and assessment materials remain in the private repository. The Unity prototype targets Meta Quest and still needs on-device validation. There is currently no verified store link for this build.

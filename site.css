@@ -238,3 +238,165 @@ footer>.wrap{flex-wrap:wrap;gap:10px}footer>.wrap>span{order:3;width:100%}
 @media(max-width:720px){.step-label{white-space:nowrap}.step-label.on{color:#175549}.hall h3{font-size:clamp(19px,4.6vw,25px)}.fleet{margin-top:6px}.report p{font-size:14px}.hall small{line-height:1.55}.options{gap:8px}}
 
 .credit{margin-top:14px}
+
+/* Compare the three administrations. */
+nav{gap:clamp(15px,2vw,34px)}
+.preview{display:inline-flex;align-items:center}
+#compare,#outcomes{padding-block:clamp(48px,5.4vw,84px)}
+#compare .intro,#outcomes .intro{margin-bottom:30px;grid-template-columns:1fr 1fr}
+#compare .intro h2,#outcomes .intro h2{font-size:clamp(37px,3.7vw,58px)}
+.atlas{background:#fffefa;border:1px solid #ced7d2;box-shadow:0 14px 38px #102b3410;border-radius:15px}
+.atlas-nav,.move,#jumps,.metric-bar,#metricTabs,.path-head,.path-head h4,.metric-value,.reading,.plot-legend,.jump-down{display:flex;align-items:center}
+.atlas-nav{padding:18px 2.8%;gap:16px;justify-content:space-between;border-bottom:1px solid #dce2de;background:#fafaf5;border-radius:15px 15px 0 0}
+.move{gap:7px;min-width:0}
+.move button{width:38px;height:38px;border-radius:50%;border:1px solid #bdcdc8;color:#174643;flex:none}
+.move button:hover:enabled{border-color:#08766d;background:#e6f2ef}
+.move button:first-child:not(:lang(ar)) svg{transform:scaleX(-1)}
+.move svg{width:18px;height:18px}
+select{color:inherit;font:inherit;cursor:pointer}
+#weekList,#scenario{padding:4px 10px;min-height:44px;font-size:14px;font-weight:700;max-width:100%;border:1px solid #bfcec9;background:#fffefa;border-radius:7px;text-overflow:ellipsis}
+#weekList{width:clamp(195px,22vw,310px);min-width:0}
+#jumps{gap:clamp(3px,.45vw,10px);flex-wrap:wrap}
+#jumps button{white-space:nowrap;font-size:13px;color:#45606a;border-radius:6px;gap:6px;padding:5px clamp(5px,.62vw,11px);min-height:38px;line-height:1.4}
+#jumps button span{font-weight:bold}
+#jumps button:hover{background:#f0ece1}
+#jumps button[aria-pressed=true],#metricTabs button[aria-pressed=true]{background:#113c45;color:#fff}
+.atlas-body{padding:25px 3% 20px}
+.issue{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.issue h3{font-size:clamp(26px,2.15vw,36px)}
+.issue p{font-size:15px;color:#49616a;max-width:51%}
+.paths,#outcomeCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.paths{padding-bottom:22px}
+.paths article{padding-inline:7%;border-inline-start:1px solid #d6dfda}
+.paths article:first-child{padding-inline-start:0;border:0}
+.paths article:last-child{padding-inline-end:0}
+.path-head{justify-content:space-between;gap:8px;min-height:45px;color:var(--gov)}
+.path-head h4{font-family:var(--display);font-size:26px;gap:10px;line-height:1.5}
+.shape{width:10px;height:10px;background:var(--gov);flex-shrink:0}
+.shape.s0{border-radius:50%}.shape.s2{transform:rotate(45deg)}
+.metric-value{gap:7px;line-height:1.2}
+.metric-value b{font-size:24px;letter-spacing:-.5px}
+.metric-value span{font-size:13px}
+.paths p{font-size:15px;line-height:1.8;text-wrap:pretty}
+[lang=en] .paths p{line-height:1.52}
+.metric-bar{border-top:1px solid #d8e0dd;padding:17px 0 8px;justify-content:space-between;gap:14px}
+#metricTabs{background:#ebf0ec;border-radius:8px;padding:4px}
+#metricTabs button{font-size:14px;line-height:1.55;border-radius:6px;min-height:37px;padding:6px 15px;font-weight:bold}
+#metricTabs button[aria-pressed=false]:hover{color:#006961}
+.reading{gap:7px;font-size:13px;color:#526972}
+.reading svg{width:19px}
+.trend{padding:3px 0 14px}
+.plot{height:clamp(156px,14vw,209px);margin:0 33px;position:relative}
+#lines,#weekSlider{width:100%;height:100%;display:block;position:absolute;top:0;left:0;overflow:visible}
+#lines{direction:ltr;fill:none;stroke:none;font:12px Arial,sans-serif}
+#lines text,.parliament text{stroke:none;font-family:Arial,sans-serif}
+#weekSlider{margin:0;opacity:0;cursor:ew-resize;width:calc(100% + 15px);left:-7.5px}
+.plot:focus-within{outline:2px solid #b67e29;outline-offset:10px;border-radius:4px}
+.plot-legend{border-top:1px solid #d8e0dd;padding-top:13px;gap:12px;justify-content:space-between;flex-wrap:wrap;color:#4b606b;font-size:14px}
+.jump-down{color:#055f59;gap:8px;font-size:15px;font-weight:bold;width:fit-content}
+.jump-down:hover{color:#7a5119;text-decoration:underline}
+.jump-down svg{width:19px;height:19px}
+.plot-legend .jump-down svg{transform:rotate(90deg)}
+#outcomes{background:radial-gradient(ellipse at center top,#113646,var(--sea) 76%)}
+#outcomeCards{border-top:1px solid #ffffff33;padding-block:34px 44px}
+#outcomeCards article{text-align:center;padding:0 8%;border-inline-start:1px solid #ffffff2b}
+#outcomeCards article:first-child{border:none}
+#outcomeCards h3{color:var(--tint);font-size:32px}
+.parliament{display:block;margin:20px auto 4px;width:76%;max-width:235px;height:auto;stroke:none;direction:ltr}
+.parliament text{font-size:32px;font-weight:bold}
+.chamber-label,.final-stats span{font-size:13px;color:#c1d0d5;display:block}
+.mandate{font-size:18px;font-weight:bold;color:var(--tint);margin:6px 0 14px}
+.final-stats{display:grid;grid-template-columns:repeat(3,1fr);padding:15px 0;border-block:1px solid #ffffff29;gap:7px;line-height:1.45}
+.final-stats strong{font-size:22px;font-variant-numeric:tabular-nums}
+#outcomeCards p{margin-top:17px;font-size:15px;color:#d8e3e7;text-align:start}
+.alternative{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;padding:clamp(24px,3vw,45px);background:#103342;border:1px solid #42707b;border-radius:14px}
+.alt-info{min-width:0;align-self:center}
+.alt-info h3{margin:10px 0 8px;font-size:clamp(30px,3vw,45px)}
+.alternative p{font-size:15px;color:#d2e2e5}
+.alt-info label{display:block;font-weight:bold;margin-top:19px;font-size:14px;margin-bottom:5px}
+#scenario{color:white;background:#08242f;border-color:#63949c;width:100%;min-height:49px;padding:8px;white-space:nowrap}
+#changeResult table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+#changeResult caption{text-align:start;font-size:18px;font-weight:700;margin-bottom:8px}
+#changeResult th,#changeResult td{text-align:center;border-bottom:1px solid #ffffff26;padding:6px 3px}
+#changeResult th:first-child{text-align:start}
+#changeResult thead th{color:#bcd2d9;font-weight:400}
+#changeResult td:nth-child(3),#changeResult caption{color:var(--gold);font-weight:bold}
+#changeResult p{margin-top:13px}
+.byline{color:#49616a}
+.study-totals{display:flex;justify-content:space-between;margin:30px 0 20px;padding:20px 0;border-block:1px solid #c7d1cd;gap:16px}
+.study-totals b{display:block;font:700 clamp(28px,2.7vw,43px) Georgia;color:#07675e}
+.study-totals span{font-size:14px;color:#455961}
+.study{gap:15px}
+.study summary{padding:8px 0}
+.study details{border-color:#b9c7c5}
+.study summary:after{color:#15675d}
+.study details p{padding-bottom:7px;color:#334e58}
+@media(max-width:1150px){
+ .atlas-nav{display:grid;justify-content:stretch;gap:9px;padding-block:12px}
+ .move,#jumps{justify-content:center}
+ #weekList{width:340px}
+ #jumps button{padding:6px 13px;font-size:14px}
+ .paths article{padding-inline:6%}
+ #outcomeCards article{padding-inline:6%}
+ .final-stats span{font-size:12px}
+}
+@media(max-width:990px){
+ .hamb{display:flex}nav{display:none;position:absolute;top:76px;inset-inline:4vw;padding:14px 24px;gap:3px;background:#08222ffb;flex-direction:column;align-items:stretch;box-shadow:0 16px 36px #030b1240;border-radius:10px}
+ nav.open{display:flex}nav a{padding:9px}nav a:after{display:none}
+ .reading{font-size:12px}
+ .metric-bar{flex-wrap:wrap;gap:4px}
+ .alternative{gap:3%;padding:24px}
+ .issue h3{font-size:25px}
+ .issue p{font-size:14px}
+ #outcomes .intro,#compare .intro{grid-template-columns:1fr;gap:10px;margin-bottom:23px}
+ #outcomes .intro p,#compare .intro p{max-width:none;justify-self:start}
+ .final-stats{gap:3px}
+ .final-stats span{font-size:11.5px}
+}
+@media(max-width:760px){
+ .atlas-body{padding:18px 5%}
+ .atlas-nav{padding:13px 4% 10px}
+ .move{min-width:0}
+ #weekList{width:calc(100% - 88px);max-width:370px;font-size:13px}
+ #jumps{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+ #jumps button{font-size:12.5px;gap:5px;padding:5px 2px;min-height:33px}
+ .issue{display:block;margin-bottom:10px}
+ .issue h3{font-size:24px}
+ .issue p{max-width:none;font-size:14px;margin-top:5px}
+ .paths,#outcomeCards,.alternative{grid-template-columns:1fr}
+ .paths{padding:0}
+ .paths article,.paths article:first-child{padding:10px 0 12px;border-inline-start:0;border-top:1px solid #dce4e1}
+ .path-head{min-height:30px}
+ .path-head h4{font-size:22px}
+ .metric-value b{font-size:21px}
+ .paths p{font-size:14px;line-height:1.7}
+ .metric-bar{padding-top:12px;gap:8px}
+ #metricTabs{width:100%}
+ #metricTabs button{flex:1;font-size:12px;line-height:1.5;padding:6px 2px}
+ .plot{margin-inline:23px 12px;height:157px}
+ #lines{font-size:11px}
+ .plot-legend{font-size:13px;gap:7px}
+ #outcomeCards{padding:0 0 16px}
+ #outcomeCards article{padding:20px 0 25px;border-inline-start:0;border-top:1px solid #ffffff35;display:grid;grid-template-columns:44% 1fr;gap:6px 4%;align-items:center}
+ #outcomeCards h3,#outcomeCards .mandate{grid-column:2;line-height:1.4;text-align:start}
+ #outcomeCards h3{align-self:end;font-size:28px}
+ #outcomeCards .mandate{font-size:16px;margin:0}
+ .parliament{margin:0 auto;width:95%;grid-column:1;grid-row:1/3;max-width:160px}
+ .chamber-label{grid-column:1;grid-row:3;font-size:12px}
+ .final-stats{grid-column:1/-1;grid-row:4;margin-top:9px;padding:9px 0}
+ .final-stats span{font-size:13px}
+ #outcomeCards p{grid-column:1/-1;grid-row:5;margin:5px 0 0;font-size:14px}
+ .alternative{gap:22px;padding:20px}
+ .alternative p{font-size:14px}
+ #changeResult table{font-size:13px}
+ #scenario{font-size:13px}
+ #changeResult th,#changeResult td{padding:5px 2px}
+ .study-totals{margin:20px 0;gap:8px}
+ .study-totals span{font-size:12px}
+}
+@media(max-width:400px){
+ #compare,#outcomes{--edge:4vw}
+ #jumps button{font-size:11px}
+ .alternative{padding:14px}
+ #changeResult table{font-size:11.5px}
+}

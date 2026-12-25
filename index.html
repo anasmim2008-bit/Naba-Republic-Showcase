@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>جمهورية نبع | Republic of Naba</title>
-<meta name="description" content="شكّل ائتلافًا، واتخذ قرارًا، وأجب عن سؤال الصحافة في محاكاة سياسية تعليمية من تطوير أنس. Try a bilingual political simulation in the fictional Republic of Naba.">
+<meta name="description" content="قارن قرارات أحمد ونضال وسامر في جمهورية نبع خلال 24 أسبوعًا وشاهد أثرها على الثقة والانتخابات. Compare three fictional governments across 24 weeks.">
 <meta name="theme-color" content="#061b27">
-<meta property="og:type" content="website"><meta property="og:title" content="جمهورية نبع | Republic of Naba"><meta property="og:description" content="محاكاة سياسية تعليمية • A political simulation by Anas"><meta property="og:image" content="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/city.webp">
+<meta property="og:type" content="website"><meta property="og:title" content="جمهورية نبع | Republic of Naba"><meta property="og:description" content="ثلاث حكومات و24 أسبوعًا • Three governments, 24 weeks"><meta property="og:image" content="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/city.webp">
 <link rel="icon" href="seal.svg" type="image/svg+xml">
 <link rel="preload" href="city.webp" as="image"><link rel="preload" href="NotoNaskhArabic-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="alternate" hreflang="ar" href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/">
 <link rel="alternate" hreflang="en" href="https://anasmim2008-bit.github.io/Naba-Republic-Showcase/?lang=en">
 <script>if(new URLSearchParams(location.search).get('lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}</script>
-<link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=24r3"><script defer src="governments.js?v=24r3"></script><script defer src="site.js?v=24r3"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
@@ -31,12 +31,13 @@
 <symbol id="repeat" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 2 8M4 4v6h6"/></symbol>
 <symbol id="git" viewBox="0 0 24 24"><path d="M8.4 21.8v-3.3c-3.8 1-4-1.8-5.7-2.5m13 5.8v-3.4c0-1.1-.3-1.8-1-2.4 3-.4 6.2-1.4 6.2-6.4 0-1.3-.4-2.5-1.5-3.5.1-.5.6-2.1-.2-4.1-1.1 0-2.3.5-4 1.7a14 14 0 0 0-6.4 0C7 2.5 6 2 4.8 2 4 4 4.5 5.6 4.6 6.1a5 5 0 0 0-1.5 3.5c0 5 3.2 6 6.2 6.4-.7.6-.9 1.3-.9 2.5"/></symbol>
 </defs></svg>
-<a href="#demo" class="skip"><span data-en="Skip to demo">تخطَّ إلى التجربة</span></a>
+<a href="#compare" class="skip"><span data-en="Skip to the comparison">انتقل إلى المقارنة</span></a>
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="seal.svg" width="49" height="52" alt=""><span data-en="Republic of Naba">جمهورية نبع</span></a>
 <nav id="nav" aria-label="التنقل" data-label="Navigation">
 <a href="#home" data-en="Home" class="active">الرئيسية</a>
-<a href="#demo" data-en="Simulation">المحاكاة</a>
+<a href="#compare" data-en="Compare">المقارنة</a>
+<a href="#demo" data-en="Demo">التجربة</a>
 <a href="#gallery" data-en="Gallery">المعرض</a>
 <a href="#research" data-en="Research">البحث</a>
 <a href="#about" data-en="About">عن المشروع</a>
@@ -52,12 +53,12 @@
 <div class="view"><img class="sky" src="city.webp" fetchpriority="high" alt=""><div class="shade"></div></div>
 <div class="wrap heroBody">
 <div class="copy">
-<div class="kicker"><i></i><span data-en="Immersive political simulation">محاكاة سياسية بالواقع الافتراضي</span></div>
+<div class="kicker"><i></i><span data-en="Political simulation in VR">محاكاة سياسية بالواقع الافتراضي</span></div>
 <h1><span data-en="Republic">جمهورية</span> <em data-en="of Naba">نبع</em></h1>
-<p data-en="Take office as prime minister. Build a coalition, steer the country through crises and defend your decisions before parliament and the press.">تولَّ رئاسة حكومة دولة خيالية. شكّل ائتلافك، وأدِر الأزمات، ودافع عن قراراتك أمام البرلمان والصحافة.</p>
+<p data-en="One coalition, three prime ministers, 24 weeks in office. Follow a disputed energy contract from the first allegation to a vote of confidence.">ائتلاف واحد وثلاثة رؤساء حكومات. تابع قرارات أحمد ونضال وسامر على مدى 24 أسبوعًا، من شبهة تضارب المصالح في عقد الطاقة إلى التصويت على الثقة.</p>
 <div class="actions">
-<a href="#demo" class="primary"><span data-en="Try the simulation">جرّب المحاكاة</span><svg class="next"><use href="#arrow"/></svg></a>
-<button class="preview" data-movie><span class="play"><svg><use href="#play"/></svg></span><span data-en="Watch the tour">شاهد الجولة</span></button>
+<a href="#compare" class="primary"><span data-en="Compare governments">قارن الحكومات</span><svg class="next"><use href="#arrow"/></svg></a>
+<a href="#demo" class="preview"><span class="play"><svg><use href="#play"/></svg></span><span data-en="Try the demo">جرّب المحاكاة</span></a>
 </div>
 </div>
 <small class="art"><svg><use href="#pin"/></svg><span data-en="Capital of Naba · Concept art">عاصمة نبع · تصوّر فني</span></small>
@@ -66,13 +67,62 @@
 <div class="facts"><div class="wrap factrow">
 <div><svg><use href="#calendar"/></svg><span><b data-en="24 weeks">24 أسبوعًا</b><small data-en="One simulated term in office">ولاية حكومية افتراضية</small></span></div>
 <div><svg><use href="#capitol"/></svg><span><b data-en="100 seats">100 مقعد</b><small data-en="A fictional parliament">برلمان متعدد الكتل</small></span></div>
-<div><svg><use href="#chat"/></svg><span><b data-en="In Arabic">تجربة عربية</b><small data-en="Negotiation and accountability">تفاوض ومساءلة سياسية</small></span></div>
+<div><svg><use href="#chat"/></svg><span><b data-en="3 governments">3 حكومات</b><small data-en="Fictional teaching cases">حالات تعليمية افتراضية</small></span></div>
 <div><svg><use href="#goggles"/></svg><span><b dir="ltr">Meta Quest</b><small data-en="VR prototype in Unity">نموذج واقع افتراضي قيد التطوير</small></span></div>
 </div></div>
+<section class="paper pad" id="compare" aria-labelledby="compareTitle">
+<div class="wrap">
+ <div class="eyebrow"><i></i><span data-en="Interactive comparison">مقارنة تفاعلية</span></div>
+ <div class="intro">
+   <h2 id="compareTitle" data-en="One coalition, three paths">ائتلاف واحد وثلاثة مسارات</h2>
+   <p data-en="Ahmed, Nidal and Samer each start with 63 of 100 seats. Choose a week to see how the same challenge played out in each fictional government.">يبدأ أحمد ونضال وسامر بالائتلاف نفسه، 63 مقعدًا من أصل 100. اختر أسبوعًا لتقارن كيف واجهت الحكومات الافتراضية الثلاث التحدّي نفسه.</p>
+ </div>
+ <div class="atlas">
+   <div class="atlas-nav">
+    <div class="move">
+     <button id="earlier" data-label="Previous week" aria-label="الأسبوع السابق"><svg><use href="#arrow"/></svg></button>
+     <select id="weekList" aria-label="اختيار الأسبوع" data-label="Select a week"></select>
+     <button id="later" data-label="Next week" aria-label="الأسبوع التالي"><svg class="next"><use href="#arrow"/></svg></button>
+    </div>
+    <div id="jumps" role="group" data-label="Key moments" aria-label="محطات رئيسية"></div>
+   </div>
+   <div class="atlas-body">
+    <div class="issue" aria-live="polite" aria-atomic="true"><h3 id="weekTitle"></h3><p id="question"></p></div>
+    <div class="paths" id="paths"></div>
+    <div class="metric-bar">
+     <div id="metricTabs" role="group" data-label="Chart indicator" aria-label="مؤشر الرسم البياني"></div>
+     <span class="reading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-4-4 4 4-4 4M6 8l-4 4 4 4"/></svg><span data-en="Drag across the chart to change weeks" >حرّك المؤشر على الرسم لتغيير الأسبوع</span></span>
+    </div>
+    <div class="trend" id="trend">
+     <div class="plot"><svg id="lines" aria-hidden="true"></svg><input type="range" min="1" max="24" value="21" step="1" id="weekSlider" aria-label="الأسبوع المعروض" data-label="Displayed week"></div>
+    </div>
+    <div class="plot-legend"><span id="plotNote"></span><a class="jump-down" href="#outcomes"><span data-en="See final results">شاهد النتائج النهائية</span><svg><use href="#arrow"/></svg></a></div>
+   </div>
+ </div>
+ <noscript>تحتاج المقارنة التفاعلية إلى جافاسكربت. Enable JavaScript to explore the comparison.</noscript>
+</div></section>
+<section id="outcomes" class="pad" aria-labelledby="finalTitle"><div class="wrap">
+ <div class="eyebrow"><i></i><span data-en="End of the term">حصيلة الولاية</span></div>
+ <div class="intro">
+  <h2 id="finalTitle" data-en="Who kept the majority?">من احتفظ بالأغلبية؟</h2>
+  <p data-en="In week 21, 51 votes keep a government in office with full powers. In week 24, the party needs 51 seats to govern alone. Public trust is a separate measure.">في الأسبوع 21 تحتاج الحكومة إلى 51 صوتًا للاحتفاظ بكامل صلاحياتها. وفي انتخابات الأسبوع 24 يحتاج الحزب إلى 51 مقعدًا للحكم منفردًا. أمّا الثقة الشعبية فمؤشر مستقل.</p>
+ </div>
+ <div id="outcomeCards"></div>
+ <div class="alternative" id="alternative">
+  <div class="alt-info">
+   <div class="eyebrow"><i></i><span data-en="What if?">ماذا لو؟</span></div>
+   <h3 data-en="Change one decision">غيّر قرارًا واحدًا</h3>
+   <p data-en="Select a different decision while keeping all other weekly choices fixed. The comparison above stays on the original paths.">اختر قرارًا بديلًا مع تثبيت قرارات الأسابيع الأخرى. تظل المقارنة أعلاه على المسارات الأصلية.</p>
+   <label for="scenario" data-en="Alternative decision">القرار البديل</label><select id="scenario"></select>
+  </div>
+  <div id="changeResult" aria-live="polite" aria-atomic="true"></div>
+ </div>
+</div></section>
+
 <section class="paper pad" id="demo">
 <div class="wrap">
 <div class="eyebrow"><i></i><span data-en="Interactive demo">التجربة التفاعلية</span></div>
-<div class="intro"><h2 data-en="The floor is yours.">القرار بين يديك</h2><p data-en="Three short decisions, no headset required. This fictional transport case was created for the showcase. Your selections stay in this tab.">ثلاث محطات قصيرة دون نظارة. صُمّمت قضية النقل هذه خصيصًا للعرض العام، وتبقى اختياراتك في هذه الصفحة.</p></div>
+<div class="intro"><h2 data-en="The floor is yours.">القرار بين يديك</h2><p data-en="Take the lead in a short, separate transport case. Build a coalition, allocate buses and answer a reporter. No headset required. Your choices stay in this tab.">في تجربة قصيرة مستقلة عن الحكومات الثلاث، شكّل ائتلافًا ووزّع الحافلات وأجب عن سؤال صحفي. لن تحتاج إلى نظارة، وتبقى اختياراتك في هذه الصفحة.</p></div>
 <div id="sim" aria-label="محاكاة قيادة الحكومة" data-label="Government simulation"></div>
 <noscript>تحتاج التجربة إلى JavaScript. Please enable JavaScript for the interactive demo.</noscript>
 </div></section>
@@ -90,13 +140,30 @@
 </div>
 </section>
 <section id="research" class="paper pad"><div class="wrap research">
-<div><div class="eyebrow"><i></i><span data-en="Research in progress">بحث قيد الإعداد</span></div>
-<h2 data-en="Can practice change how we argue a case?">هل يُغيّر التدريب طريقة بناء الحجة السياسية؟</h2>
+<div>
+ <div class="eyebrow"><i></i><span data-en="Design and comparative study">دراسة تصميمية وتحليل مقارن</span></div>
+ <h2 data-en="From coalition formation to a confidence vote">من تشكيل الائتلاف إلى اختبار الثقة</h2>
+ <p class="byline" data-en="Zuhdi Zahdeh · December 2026">زهدي زاهدة · كانون الأول 2026</p>
+ <div class="study-totals">
+  <div><b>72</b><span data-en="Weekly decisions">قرارًا أسبوعيًا</span></div>
+  <div><b>360</b><span data-en="Changes tested">تغييرًا اختُبر</span></div>
+  <div><b>341</b><span data-en="Complete replays">مسارًا مكتملًا</span></div>
+ </div>
+ <a class="jump-down" href="#compare"><span data-en="Explore the three cases">استكشف الحالات الثلاث</span><svg class="next"><use href="#arrow"/></svg></a>
 </div>
-<div class="study"><p data-en="A report alleges a conflict of interest in a power plant contract. Pausing construction could threaten the electricity supply. What evidence justifies a delay, and how would you defend your decision in public?">وصل بلاغ عن تضارب مصالح في عقد محطة كهرباء، وقد يهدّد تعليق العمل إمدادات الطاقة. ما الدليل الذي يبرّر التأجيل؟ وكيف تشرح قرارك للمواطنين؟</p>
-<p data-en="The proposed study compares two groups of political science students, randomly assigned to practise in a headset or on a screen. Both groups would then tackle an unfamiliar policy case, explaining their trade-offs and responding to new evidence.">تقترح الدراسة توزيع طلبة العلوم السياسية عشوائيًا بين مجموعتين تتدرب إحداهما بالنظارة والأخرى على الشاشة. بعدها يواجه الطلبة قضية جديدة، ويشرحون المفاضلات التي أجروها وكيف راجعوا قراراتهم عند ظهور أدلة جديدة.</p>
-<p class="status" data-en="The simulation rules have been checked computationally. No student performance data have been collected.">فُحصت قواعد المحاكاة حسابيًا، ولم تُجمع بعد بيانات عن أداء الطلبة.</p>
+<div class="study">
+ <p data-en="Can a prime minister win the vote but lose the public’s trust?">هل يمكن لرئيس الحكومة أن يكسب أصوات النواب ويفقد ثقة الجمهور؟</p>
+ <p data-en="The study follows three fictional governments over 24 weeks in six teaching sessions. A conflict of interest is alleged in week 3. By week 13 a family connection is confirmed, but bribery remains unproven. How should each leader revise the earlier decision?">تتتبّع الدراسة ثلاث حكومات افتراضية خلال 24 أسبوعًا موزّعة على ستة لقاءات تعليمية. في الأسبوع الثالث تظهر شبهة تضارب مصالح. وفي الثالث عشر تثبت قرابة لم يُفصح عنها وتبقى الرشوة غير مثبتة. كيف يراجع كل رئيس حكومة قراره السابق؟</p>
+ <p data-en="The team tested five alternatives to each decision. Caretaker rules stopped 19 replays. In six, the alternative itself was unavailable. In thirteen, losing confidence ruled out a later commitment.">اختُبرت خمسة بدائل لكل قرار. أوقفت قيود تصريف الأعمال 19 محاولة، إذ منعت البديل نفسه في ست حالات، ومنعت تنفيذ التزام لاحق بعد خسارة الثقة في 13 حالة.</p>
+ <details><summary data-en="How is reasoning assessed?">كيف تُقيَّم الحجة السياسية؟</summary>
+  <p data-en="The proposed assessment separates political outcomes, accuracy in reading the record and the quality of the argument. It considers diagnosis, evidence, trade-offs, negotiation, fairness and accountability. Winning more seats alone does not demonstrate stronger reasoning.">يفصل التقويم المقترح بين مصير الحكومة، ودقة قراءة السجل، وجودة الحجة. يشمل تشخيص المشكلة وفحص الأدلة والمفاضلة والتفاوض والعدالة والمساءلة. لا تكفي زيادة المقاعد للحكم على جودة التبرير.</p>
+ </details>
+ <details><summary data-en="How would VR be tested?">كيف سيُختبر أثر الواقع الافتراضي؟</summary>
+  <p data-en="A proposed trial would randomly assign political science students to the same simulation on a headset or a desktop. Assessors would score an unfamiliar written case within 48 hours and another after 21 days without knowing the student’s group.">تقترح الدراسة توزيع طلبة العلوم السياسية عشوائيًا بين النظارة والشاشة لتجربة المحاكاة نفسها. يُقيّم محكّمون لا يعرفون مجموعة الطالب حجّته المكتوبة في قضية جديدة خلال 48 ساعة، ثم في قضية أخرى بعد 21 يومًا.</p>
+ </details>
+ <p class="status" data-en="These are model results from scripted cases. No student performance data have been collected. The detailed reports and session records remain private.">النتائج حسابية لحالات تعليمية مؤلّفة. لم تُجمع بيانات ميدانية عن أداء الطلبة. تبقى التقارير التفصيلية وسجلات الجلسات في المستودع الخاص.</p>
 </div></div></section>
+
 <section id="about" class="pad"><div class="wrap about">
 <div><div class="eyebrow"><i></i><span data-en="About the project">عن المشروع</span></div>
 <h2 data-en="From city to republic">من مدينة إلى جمهورية</h2>
@@ -105,7 +172,7 @@
 <a class="textlink" href="https://github.com/anasmim2008-bit/Naba-Republic-Showcase" rel="noopener" target="_blank"><svg><use href="#git"/></svg><span data-en="Visit the public repository">تصفّح المستودع العام</span><svg><use href="#out"/></svg></a>
 </div>
 <div class="history"><h3 data-en="Development milestones">سجل التطوير</h3>
-<details open><summary><bdi>0.5.0</bdi><span data-en="Republic of Naba">جمهورية نبع</span></summary><p data-en="Build 9 expands the project to a national government. This Unity prototype for Meta Quest is pending device validation. No verified Meta Store listing is available for this version.">يوسّع البناء 9 المحاكاة إلى حكومة وطنية. ينتظر نموذج Unity المخصّص لنظارات Meta Quest التحقق على الجهاز. لا يتوفر حاليًا رابط متجر موثّق لهذا الإصدار.</p></details>
+<details open><summary><bdi>0.5.0</bdi><span data-en="Republic of Naba">جمهورية نبع</span></summary><p data-en="Build 9 follows a government through 24 weeks, from coalition talks to the election. The Unity prototype for Meta Quest still needs on-device testing.">يتتبّع البناء 9 الحكومة طوال 24 أسبوعًا، من مفاوضات الائتلاف إلى الانتخابات. ما زال نموذج Unity لنظارات Meta Quest بحاجة إلى اختبار على الجهاز.</p></details>
 <details><summary><bdi>0.4.1</bdi><span data-en="Browser edition">التدريب على المتصفح</span></summary><p data-en="A local desktop edition lets learners review their decision history and revisit the city exercise.">نسخة محلية تتيح مراجعة سجل القرارات وإعادة تدريب المدينة على الحاسوب.</p></details>
 <details><summary><bdi>0.4.0</bdi><span data-en="Interdependent services">ترابط الخدمات</span></summary><p data-en="An eight-week exercise links energy supply, water distribution and budget negotiations.">تدريب يمتد ثمانية أسابيع يربط إمدادات الطاقة بتوزيع المياه والتفاوض على التمويل.</p></details>
 <details><summary><bdi>0.1.2</bdi><span data-en="Naba City">مدينة نبع</span></summary><p data-en="The first water challenge asks how to share a limited supply between two districts and how much to save for tomorrow.">تتطلب أزمة المياه توزيع مخزون محدود بين حيّين وتحديد ما يبقى للغد.</p></details>
